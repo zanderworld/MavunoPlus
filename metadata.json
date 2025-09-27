@@ -1,0 +1,5 @@
+{
+  "name": "MavunoPlus Farmer Assistant",
+  "description": "An offline-first, AI-powered assistant for smallholder farmers, providing actionable advice on weather, crop health, markets, and finance.",
+  "requestFramePermissions": []
+}
